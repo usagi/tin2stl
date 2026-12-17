@@ -1,14 +1,17 @@
 [package]
 name = "tin2stl"
-version = "1.0.0"
-edition = "2021"
-description = "Converts tin files to stl files"
-license = "MIT"
+version = "2.0.0"
+edition = "2024"
+rust-version = "1.100.1"
+authors = ["USAGI.NETWORK / Usagi Ito <the@usagi.network>"]
+description = "Zero-dependency TIN (Triangulated Irregular Network) to Binary/ASCII STL converter with f64 GIS recentering and watertight 3D-printable base extrusion."
+documentation = "https://docs.rs/tin2stl/"
 repository = "https://github.com/usagi/tin2stl"
 readme = "README.md"
-keywords = ["tin", "stl", "3d", "3d-printing", "3d-model"]
-categories = ["3d", "3d-printing", "3d-model"]
-authors = ["usagi"]
-documentation = "https://docs.rs/tin2stl"
+license = "MIT"
+keywords = ["tin", "stl", "3d-printing", "gis", "mesh"]
+categories = ["command-line-utilities", "rendering::data-formats", "science::geo"]
+exclude = [".github/*", "test.tin", "test.tin.stl"]
 
-[dependencies]
+[lints.rust]
+unsafe_code = "forbid"
